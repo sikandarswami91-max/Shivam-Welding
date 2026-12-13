@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCE7F2"/>
+      <stop offset="65%" stop-color="#F1ECE2"/>
+      <stop offset="100%" stop-color="#E5DDD0"/>
+    </linearGradient>
+    <linearGradient id="darkSteel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#283B52"/>
+      <stop offset="50%" stop-color="#142B45"/>
+      <stop offset="100%" stop-color="#0D1C2E"/>
+    </linearGradient>
+    <linearGradient id="galv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D7DFE7"/>
+      <stop offset="45%" stop-color="#AEB9C6"/>
+      <stop offset="50%" stop-color="#8F9BA8"/>
+      <stop offset="100%" stop-color="#C8D1DC"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#CFC6B7"/>
+      <stop offset="55%" stop-color="#DDD5C7"/>
+      <stop offset="100%" stop-color="#B8AE9E"/>
+    </linearGradient>
+    <linearGradient id="paver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8C0B4"/>
+      <stop offset="100%" stop-color="#A8A095"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E56"/>
+      <stop offset="50%" stop-color="#D97324"/>
+      <stop offset="100%" stop-color="#8F4812"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <rect y="455" width="800" height="145" fill="url(#paver)"/>
+  <line x1="0" y1="455" x2="800" y2="455" stroke="#8C8378" stroke-width="2"/>
+  
+    <rect x="70" y="120" width="80" height="345" fill="url(#stone)" stroke="#9A9081" stroke-width="2"/>
+    <rect x="650" y="120" width="80" height="345" fill="url(#stone)" stroke="#9A9081" stroke-width="2"/>
+    <rect x="158" y="150" width="238" height="302" fill="#EAE6DF" opacity="0.35"/>
+    <rect x="404" y="150" width="238" height="302" fill="#EAE6DF" opacity="0.35"/>
+    <rect x="158" y="150" width="238" height="302" fill="none" stroke="url(#darkSteel)" stroke-width="14"/>
+    <rect x="404" y="150" width="238" height="302" fill="none" stroke="url(#darkSteel)" stroke-width="14"/>
+    <rect x="158" y="340" width="238" height="108" fill="url(#darkSteel)"/>
+    <rect x="404" y="340" width="238" height="108" fill="url(#darkSteel)"/>
+    <rect x="184.11111111111111" y="156" width="10" height="186" fill="#142B45"/><rect x="209.22222222222223" y="156" width="10" height="186" fill="#142B45"/><rect x="234.33333333333331" y="156" width="10" height="186" fill="#142B45"/><rect x="259.44444444444446" y="156" width="10" height="186" fill="#142B45"/><rect x="284.55555555555554" y="156" width="10" height="186" fill="#142B45"/><rect x="309.66666666666663" y="156" width="10" height="186" fill="#142B45"/><rect x="334.77777777777777" y="156" width="10" height="186" fill="#142B45"/><rect x="359.8888888888889" y="156" width="10" height="186" fill="#142B45"/>
+    <rect x="430.1111111111111" y="156" width="10" height="186" fill="#142B45"/><rect x="455.22222222222223" y="156" width="10" height="186" fill="#142B45"/><rect x="480.3333333333333" y="156" width="10" height="186" fill="#142B45"/><rect x="505.44444444444446" y="156" width="10" height="186" fill="#142B45"/><rect x="530.5555555555555" y="156" width="10" height="186" fill="#142B45"/><rect x="555.6666666666666" y="156" width="10" height="186" fill="#142B45"/><rect x="580.7777777777778" y="156" width="10" height="186" fill="#142B45"/><rect x="605.8888888888889" y="156" width="10" height="186" fill="#142B45"/>
+    <rect x="164" y="205" width="226" height="10" fill="#142B45"/>
+    <rect x="410" y="205" width="226" height="10" fill="#142B45"/>
+    <rect x="378" y="275" width="12" height="58" rx="3" fill="url(#bronze)"/>
+    <rect x="410" y="275" width="12" height="58" rx="3" fill="url(#bronze)"/>
+    <circle cx="152" cy="180" r="7" fill="#F47B20"/>
+    <circle cx="152" cy="420" r="7" fill="#F47B20"/>
+    <circle cx="648" cy="180" r="7" fill="#F47B20"/>
+    <circle cx="648" cy="420" r="7" fill="#F47B20"/>
+  
+</svg>

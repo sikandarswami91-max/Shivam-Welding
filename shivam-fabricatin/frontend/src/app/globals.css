@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #142B45;
+  --color-navy-dark: #0E1F33;
+  --color-navy-light: #1D3B5E;
+  --color-orange: #F47B20;
+  --color-orange-hover: #DC6812;
+  --color-surface-light: #F4F6F8;
+  --color-ink: #17212B;
+  --color-ink-muted: #4A5568;
+  --color-border-subtle: #DCE2E8;
+
+  --font-display: var(--font-jakarta), var(--font-gujarati), system-ui, sans-serif;
+  --font-sans: var(--font-dm-sans), var(--font-gujarati), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #FFFFFF;
+    color: #17212B;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@keyframes hero-marquee-rtl {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.hero-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: hero-marquee-rtl 36s linear infinite;
+  will-change: transform;
+}
+
+.hero-marquee-wrapper:hover .hero-marquee-track,
+.hero-marquee-wrapper:active .hero-marquee-track,
+.hero-marquee-wrapper:focus-within .hero-marquee-track {
+  animation-play-state: paused;
+}
+
+.products-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: hero-marquee-rtl 56s linear infinite;
+  will-change: transform;
+}
+
+.products-marquee-wrapper:hover .products-marquee-track,
+.products-marquee-wrapper:active .products-marquee-track,
+.products-marquee-wrapper:focus-within .products-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-marquee-track,
+  .products-marquee-track {
+    animation: none;
+  }
+}
